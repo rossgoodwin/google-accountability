@@ -1,18 +1,3 @@
 {
- "maps-nomap|gulf|Gulf of America|gl=ca": 1,
- "maps-nomap|gulf|Gulf of America|gl=gb": 1,
- "maps-nomap|gulf|Gulf of America|gl=mx": 1,
- "maps-nomap|gulf|Gulf of America|gl=us": 1,
- "maps-nomap|gulf|Gulf of Mexico|gl=ca": 1,
- "maps-nomap|gulf|Gulf of Mexico|gl=gb": 1,
- "maps-nomap|gulf|Gulf of Mexico|gl=mx": 1,
- "maps-nomap|gulf|Gulf of Mexico|gl=us": 1,
- "maps-nomap|lake|Lake America|gl=ca": 1,
- "maps-nomap|lake|Lake America|gl=gb": 1,
- "maps-nomap|lake|Lake America|gl=mx": 1,
- "maps-nomap|lake|Lake America|gl=us": 1,
- "maps-nomap|lake|Lake Ontario|gl=ca": 1,
- "maps-nomap|lake|Lake Ontario|gl=gb": 1,
- "maps-nomap|lake|Lake Ontario|gl=mx": 1,
- "maps-nomap|lake|Lake Ontario|gl=us": 1
+ "feeds": 1
 }
