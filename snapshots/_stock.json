@@ -2,13 +2,13 @@
  "currency": "USD",
  "daily_closes": {
   "2026-11-27": 272.44,
-  "2026-11-30": 283.58
+  "2026-11-30": 284.57
  },
  "exchange": "Nasdaq",
- "fetched_at": "2026-11-30 15:27 UTC",
- "market_time": 1796052900,
+ "fetched_at": "2026-11-30 15:43 UTC",
+ "market_time": 1796053920,
  "previous_close": 272.44,
- "price": 283.58,
+ "price": 284.57,
  "session": "live",
  "source": "Nasdaq",
  "symbol": "GOOG"
