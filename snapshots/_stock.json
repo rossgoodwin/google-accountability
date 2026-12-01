@@ -3,13 +3,13 @@
  "daily_closes": {
   "2026-11-27": 272.44,
   "2026-11-30": 291.78,
-  "2026-12-01": 297.0
+  "2026-12-01": 296.84
  },
  "exchange": "Nasdaq",
- "fetched_at": "2026-12-01 18:21 UTC",
- "market_time": 1796149740,
+ "fetched_at": "2026-12-01 18:31 UTC",
+ "market_time": 1796150400,
  "previous_close": 291.78,
- "price": 297.0,
+ "price": 296.84,
  "session": "live",
  "source": "Nasdaq",
  "symbol": "GOOG"
