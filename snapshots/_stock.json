@@ -6,8 +6,8 @@
   "2026-12-01": 294.29
  },
  "exchange": "Nasdaq",
- "fetched_at": "2026-12-01 15:29 UTC",
- "market_time": 1796139480,
+ "fetched_at": "2026-12-01 15:45 UTC",
+ "market_time": 1796140440,
  "previous_close": 291.78,
  "price": 294.29,
  "session": "live",
