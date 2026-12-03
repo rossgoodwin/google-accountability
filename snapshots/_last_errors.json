@@ -1,1 +1,3 @@
-{}
+{
+ "stock": "RuntimeError('yahoo: HTTPError(\\'429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GOOG?range=3mo&interval=1d&includePrePost=false | yahoo: HTTPError(\\'429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/GOOG?ran"
+}
