@@ -166,5 +166,13 @@
   "provenance": false,
   "source": "maps",
   "time": "2026-12-04 04:43 UTC"
+ },
+ {
+  "key": "lake|Lake America|gl=ca|on_screen",
+  "new": "none",
+  "old": "Lake Ontario",
+  "provenance": false,
+  "source": "maps",
+  "time": "2026-12-04 08:44 UTC"
  }
 ]
