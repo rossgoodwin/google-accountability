@@ -214,5 +214,13 @@
   "provenance": false,
   "source": "fedreg",
   "time": "2026-12-05 07:30 UTC"
+ },
+ {
+  "key": "lake|Lake America|gl=us|on_screen",
+  "new": "Lake America, Lake Ontario",
+  "old": "Lake America",
+  "provenance": false,
+  "source": "maps",
+  "time": "2026-12-05 12:46 UTC"
  }
 ]
