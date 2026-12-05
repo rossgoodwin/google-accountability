@@ -1,1 +1,9 @@
-{}
+{
+ "maps|lake|Lake America|gl=us|on_screen": {
+  "count": 1,
+  "issue": 337,
+  "new": "Lake America",
+  "old": "Lake America, Lake Ontario",
+  "since": "2026-12-05 13:31 UTC"
+ }
+}
