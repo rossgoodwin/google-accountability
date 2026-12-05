@@ -1,16 +1,30 @@
 {
  "earth|lake|Lake America|on_screen": {
-  "count": 1,
+  "count": 2,
   "issue": 350,
   "new": "none",
   "old": "Lake America",
   "since": "2026-12-05 17:16 UTC"
  },
- "maps|lake|Lake America|gl=us|on_screen": {
+ "maps|lake|Lake America|gl=ca|on_screen": {
   "count": 1,
-  "issue": 349,
-  "new": "Lake America, Lake Ontario",
-  "old": "Lake America",
-  "since": "2026-12-05 17:16 UTC"
+  "issue": 351,
+  "new": "none",
+  "old": "Lake Ontario",
+  "since": "2026-12-05 17:31 UTC"
+ },
+ "maps|lake|Lake Ontario|gl=ca|on_screen": {
+  "count": 1,
+  "issue": 353,
+  "new": "Lake Ontario",
+  "old": "none",
+  "since": "2026-12-05 17:31 UTC"
+ },
+ "maps|lake|Lake Ontario|gl=us|on_screen": {
+  "count": 1,
+  "issue": 352,
+  "new": "Lake America",
+  "old": "none",
+  "since": "2026-12-05 17:31 UTC"
  }
 }
