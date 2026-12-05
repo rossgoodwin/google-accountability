@@ -198,5 +198,21 @@
   "provenance": false,
   "source": "maps",
   "time": "2026-12-04 19:00 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/07/2026-24772/coastal-migratory-pelagic-resources-in-the-gulf-of-america-and-atlantic-region-framework-amendment",
+  "new": "2026-12-07  Coastal Migratory Pelagic Resources in the Gulf of America and Atlantic Region; Framework Amendment 14",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-05 07:30 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/07/2026-24758/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+  "new": "2026-12-07  Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; National Sea Turtle Stranding and Salvage Network Stranding and Gear Interaction Data Collection",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-05 07:30 UTC"
  }
 ]
