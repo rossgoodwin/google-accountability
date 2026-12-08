@@ -294,5 +294,21 @@
   "provenance": true,
   "source": "pages",
   "time": "2026-12-07 13:05 UTC"
+ },
+ {
+  "key": "Lake America|https://www.federalregister.gov/documents/2026/12/08/2026-24825/endangered-and-threatened-wildlife-and-plants-90-day-findings-for-14-species",
+  "new": "2026-12-08  Endangered and Threatened Wildlife and Plants; 90-Day Findings for 14 Species",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-08 07:44 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/08/2026-24820/atlantic-highly-migratory-species-exempted-fishing-scientific-research-display-and-shark-research",
+  "new": "2026-12-08  Atlantic Highly Migratory Species; Exempted Fishing, Scientific Research, Display, and Shark Research Fishery Permits; Letters of Acknowledgement",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-08 07:44 UTC"
  }
 ]
