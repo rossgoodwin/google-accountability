@@ -342,5 +342,13 @@
   "provenance": false,
   "source": "fedreg",
   "time": "2026-12-09 09:25 UTC"
+ },
+ {
+  "key": "lake|Lake America|gl=ca|on_screen",
+  "new": "Lake Ontario",
+  "old": "none",
+  "provenance": false,
+  "source": "maps",
+  "time": "2026-12-09 14:26 UTC"
  }
 ]
