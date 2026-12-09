@@ -1,1 +1,3 @@
-{}
+{
+ "fedreg": "HTTPError('503 Server Error: Service Temporarily Unavailable for url: https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22Gulf+of+America%22&order=newest&per_page=20&fields%5B%5D=title&fields%5B%5D=html_url&fields%5B%5D=publication_date')"
+}
