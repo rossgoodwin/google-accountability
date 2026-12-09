@@ -350,5 +350,13 @@
   "provenance": false,
   "source": "maps",
   "time": "2026-12-09 14:26 UTC"
+ },
+ {
+  "key": "gulf|Gulf of America|gl=ca|on_screen",
+  "new": "none",
+  "old": "Gulf of America",
+  "provenance": false,
+  "source": "maps",
+  "time": "2026-12-09 15:26 UTC"
  }
 ]
