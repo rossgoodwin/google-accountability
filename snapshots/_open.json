@@ -1,9 +1,9 @@
 {
- "maps|lake|Lake America|gl=ca|on_screen": {
-  "count": 2,
-  "issue": 499,
-  "new": "Lake Ontario",
-  "old": "none",
-  "since": "2026-12-09 00:41 UTC"
+ "earth|lake|Lake America|on_screen": {
+  "count": 1,
+  "issue": 502,
+  "new": "none",
+  "old": "Lake America",
+  "since": "2026-12-09 01:10 UTC"
  }
 }
