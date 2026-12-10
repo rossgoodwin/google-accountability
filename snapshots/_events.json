@@ -366,5 +366,13 @@
   "provenance": false,
   "source": "maps",
   "time": "2026-12-09 17:28 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/10/2026-25040/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-grouper-fishery-of-the-south",
+  "new": "2026-12-10  Fisheries of the Caribbean, Gulf of America, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic Region; Abbreviated Framework Amendment 5",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-10 06:58 UTC"
  }
 ]
