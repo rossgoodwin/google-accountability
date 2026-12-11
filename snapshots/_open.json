@@ -1,13 +1,6 @@
 {
- "earth|lake|Lake America|on_screen": {
-  "count": 1,
-  "issue": 648,
-  "new": "none",
-  "old": "Lake America",
-  "since": "2026-12-11 09:32 UTC"
- },
  "maps|gulf|Gulf of America|gl=ca|on_screen": {
-  "count": 2,
+  "count": 3,
   "issue": 647,
   "new": "none",
   "old": "Gulf of America",
