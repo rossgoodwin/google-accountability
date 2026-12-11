@@ -390,5 +390,21 @@
   "provenance": false,
   "source": "maps",
   "time": "2026-12-10 13:13 UTC"
+ },
+ {
+  "key": "gulf|Gulf of America|gl=ca|on_screen",
+  "new": "none",
+  "old": "Gulf of America",
+  "provenance": false,
+  "source": "maps",
+  "time": "2026-12-11 10:02 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/11/2026-25196/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-a",
+  "new": "2026-12-11  Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to a Marine Geophysical Survey in the Nauru Basin of Greater Micronesia in the Northwest Pacific Ocean",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-11 10:02 UTC"
  }
 ]
