@@ -414,5 +414,13 @@
   "provenance": false,
   "source": "maps",
   "time": "2026-12-11 13:47 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/14/2026-25353/fisheries-of-the-south-atlantic-gulf-of-america-and-caribbean-southeast-data-assessment-and-review",
+  "new": "2026-12-14  Fisheries of the South Atlantic, Gulf of America and Caribbean; Southeast Data, Assessment, and Review",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-12 10:34 UTC"
  }
 ]
