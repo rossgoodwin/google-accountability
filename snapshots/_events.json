@@ -470,5 +470,13 @@
   "provenance": false,
   "source": "maps",
   "time": "2026-12-14 09:15 UTC"
+ },
+ {
+  "key": "google_news|Google Maps renames Lake Ontario as 'Lake America' for US users following Trump order - New Age BD",
+  "new": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbE5VSU5nYW5pMWlYUlBqV1JvQkxQSzFJcW1zSnJuNTRUX2FGMUZxM214Z1hVeWpkLUUxVTRPQTVWNm54c0JIUkNYaTB3bTVZVUN1cV9wM2RUd3BCTVh1OUtBTTRPUlF0WmxjMHZYdVhCVFJmYnhIOVJOaG4waXYtNA?oc=5",
+  "old": null,
+  "provenance": false,
+  "source": "feeds",
+  "time": "2026-12-14 20:41 UTC"
  }
 ]
