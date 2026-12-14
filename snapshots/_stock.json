@@ -65,13 +65,13 @@
   "2026-12-09": 278.59,
   "2026-12-10": 268.34,
   "2026-12-11": 264.76,
-  "2026-12-14": 266.49
+  "2026-12-14": 267.18
  },
  "exchange": "Nasdaq",
- "fetched_at": "2026-12-14 16:53 UTC",
- "market_time": 1797267720,
+ "fetched_at": "2026-12-14 17:08 UTC",
+ "market_time": 1797268500,
  "previous_close": 264.8,
- "price": 266.49,
+ "price": 267.18,
  "session": "live",
  "source": "Nasdaq",
  "symbol": "GOOG"

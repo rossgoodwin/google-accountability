@@ -1,16 +1,1 @@
-{
- "maps|gulf|Gulf of America|gl=ca|on_screen": {
-  "count": 1,
-  "issue": 812,
-  "new": "none",
-  "old": "Gulf of America",
-  "since": "2026-12-14 16:53 UTC"
- },
- "maps|lake|Lake America|gl=ca|on_screen": {
-  "count": 1,
-  "issue": 813,
-  "new": "none",
-  "old": "Lake Ontario",
-  "since": "2026-12-14 16:53 UTC"
- }
-}
+{}
