@@ -32,7 +32,13 @@ jobs:
     env:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
     steps:
+      # Check out the branch tip, not the commit that triggered the run: a run
+      # that waited in the concurrency queue would otherwise build its snapshot
+      # on a tree the previous run has already moved past, and the generated
+      # files (index.html, snapshots/_stock.json) then conflict on push.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:
