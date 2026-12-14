@@ -446,5 +446,13 @@
   "provenance": false,
   "source": "maps",
   "time": "2026-12-13 08:19 UTC"
+ },
+ {
+  "key": "lake|Lake America|on_screen",
+  "new": "Lake America",
+  "old": "none",
+  "provenance": false,
+  "source": "earth",
+  "time": "2026-12-14 06:59 UTC"
  }
 ]
