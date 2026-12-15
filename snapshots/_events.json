@@ -478,5 +478,29 @@
   "provenance": false,
   "source": "feeds",
   "time": "2026-12-14 20:41 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/15/2026-25517/gulf-council-public-meeting",
+  "new": "2026-12-15  Gulf Council; Public Meeting",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-15 08:57 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/15/2026-25446/agency-information-collection-extension",
+  "new": "2026-12-15  Agency Information Collection Extension",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-15 08:57 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/15/2026-25442/taking-and-importing-marine-mammals-taking-marine-mammals-incidental-to-geophysical-surveys-related",
+  "new": "2026-12-15  Taking and Importing Marine Mammals; Taking Marine Mammals Incidental to Geophysical Surveys Related to Oil and Gas Activities in the Gulf of America",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-15 08:57 UTC"
  }
 ]
