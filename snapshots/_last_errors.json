@@ -1,1 +1,4 @@
-{}
+{
+ "feeds": "HTTPError('429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Lake+America%22+OR+%22Gulf+of+America%22+%22Google+Maps%22+OR+%22Google+Earth%22&hl=en-US&gl=US&ceid=US:en')",
+ "pages": "HTTPError('429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://support.google.com/maps/answer/3145721%3Fhl%3Den&hl=en&q=EgQDKp18GJvGg9kGIjBwZXjZcByAYRFTdE9P0Sbrf3epcB28huaKuzdxOJ_m8g7cRHRO8Mxp38OJClW3JJUyAnJSWgFDYOi-yPTDh6PcbQ')"
+}
