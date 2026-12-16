@@ -502,5 +502,13 @@
   "provenance": false,
   "source": "fedreg",
   "time": "2026-12-15 08:57 UTC"
+ },
+ {
+  "key": "Lake America|https://www.federalregister.gov/documents/2026/12/16/2026-25631/lake-america-technical-amendment",
+  "new": "2026-12-16  Lake America Technical Amendment",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-16 08:39 UTC"
  }
 ]
