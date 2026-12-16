@@ -1,6 +1,1 @@
-{
- "earth|lake|Lake America": "TimeoutError('Page.goto: Timeout 60000ms exceeded.\\nCall log:\\n  - navigating to \"https://earth.google.com/web/@43.65,-77.85,0a,450000d,35y,0h,0t,0r\", waiting until \"domcontentloaded\"\\n')",
- "fedreg": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.federalregister.gov\\', port=443): Max retries exceeded with url: /api/v1/documents.json?conditions%5Bterm%5D=%22Lake+America%22&order=newest&per_page=20&fields%5B%5D=title&fields%5B%5D=html_url&fields%5B%5D=publication_date (Caused by Nam",
- "feeds": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'blog.google\\', port=443): Max retries exceeded with url: /rss/ (Caused by NameResolutionError(\"HTTPSConnection(host=\\'blog.google\\', port=443): Failed to resolve \\'blog.google\\' ([Errno -3] Temporary failure in name resolution)\"))'))",
- "pages": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'blog.google\\', port=443): Max retries exceeded with url: /products/maps/united-states-geographic-name-change-feb-2025/ (Caused by NameResolutionError(\"HTTPSConnection(host=\\'blog.google\\', port=443): Failed to resolve \\'blog.google\\' ([Errno "
-}
+{}
