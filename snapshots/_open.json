@@ -1,1 +1,9 @@
-{}
+{
+ "earth|lake|Lake America|on_screen": {
+  "count": 1,
+  "issue": 1000,
+  "new": "none",
+  "old": "Lake America",
+  "since": "2026-12-18 14:08 UTC"
+ }
+}
