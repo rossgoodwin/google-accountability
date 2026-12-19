@@ -558,5 +558,21 @@
   "provenance": false,
   "source": "maps",
   "time": "2026-12-17 23:07 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz",
+  "new": "2026-12-21  1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-19 08:54 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water",
+  "new": "2026-12-21  Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-19 08:54 UTC"
  }
 ]
