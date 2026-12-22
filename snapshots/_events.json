@@ -574,5 +574,21 @@
   "provenance": false,
   "source": "fedreg",
   "time": "2026-12-19 08:54 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/22/2026-26054/fisheries-of-the-gulf-of-america-southeast-data-assessment-and-review-public-meeting",
+  "new": "2026-12-22  Fisheries of the Gulf of America; Southeast Data, Assessment, and Review; Public Meeting",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-22 11:00 UTC"
+ },
+ {
+  "key": "Gulf of America|https://www.federalregister.gov/documents/2026/12/22/2026-26053/reef-fish-fishery-in-the-gulf-of-america-2027-recreational-private-angling-component-closure-for-red",
+  "new": "2026-12-22  Reef Fish Fishery in the Gulf of America; 2027 Recreational Private Angling Component Closure for Red Snapper in Federal Waters Off Texas",
+  "old": null,
+  "provenance": false,
+  "source": "fedreg",
+  "time": "2026-12-22 11:00 UTC"
  }
 ]
