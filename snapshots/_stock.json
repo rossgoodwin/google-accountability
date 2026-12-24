@@ -76,8 +76,8 @@
   "2026-12-24": 287.89
  },
  "exchange": "Nasdaq",
- "fetched_at": "2026-12-24 14:53 UTC",
- "market_time": 1798124541,
+ "fetched_at": "2026-12-24 15:08 UTC",
+ "market_time": 1798125480,
  "previous_close": 285.5,
  "price": 287.89,
  "source": "CNBC",
