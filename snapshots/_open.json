@@ -1,1 +1,9 @@
-{}
+{
+ "earth|gulf|Gulf of America|on_screen": {
+  "count": 1,
+  "issue": 1146,
+  "new": "none",
+  "old": "Gulf of America",
+  "since": "2026-12-24 17:08 UTC"
+ }
+}
