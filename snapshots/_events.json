@@ -630,5 +630,13 @@
   "provenance": false,
   "source": "fedreg",
   "time": "2026-12-24 16:23 UTC"
+ },
+ {
+  "key": "gulf|Gulf of America|gl=gb|on_screen",
+  "new": "none",
+  "old": "Gulf of America",
+  "provenance": false,
+  "source": "maps",
+  "time": "2026-12-25 13:55 UTC"
  }
 ]
