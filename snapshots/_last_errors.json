@@ -1,4 +1,3 @@
 {
- "pages": "HTTPError('429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://support.google.com/maps/answer/3145721%3Fhl%3Den&hl=en&q=EgQDKp0fGIvrvNkGIjA0gwCpNYUrHl-2XOP3krrYItkAl3uwmkGZoNcfzODq9-XJt2IysemJcCsL2MgW9iEyAnJSWgFDYNfq65OC_bXmygE')",
  "stock": "RuntimeError('yahoo: HTTPError(\\'429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GOOG?range=3mo&interval=1d&includePrePost=false | yahoo: HTTPError(\\'429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/GOOG?ran"
 }
