@@ -1,1 +1,16 @@
-{}
+{
+ "maps|gulf|Gulf of America|gl=ca|on_screen": {
+  "count": 1,
+  "issue": 1312,
+  "new": "none",
+  "old": "Gulf of America",
+  "since": "2026-12-27 12:29 UTC"
+ },
+ "maps|gulf|Gulf of America|gl=gb|on_screen": {
+  "count": 1,
+  "issue": 1313,
+  "new": "none",
+  "old": "Gulf of America",
+  "since": "2026-12-27 12:29 UTC"
+ }
+}
