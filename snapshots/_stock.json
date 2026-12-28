@@ -73,13 +73,14 @@
   "2026-12-21": 285.87,
   "2026-12-22": 286.02,
   "2026-12-23": 285.5,
-  "2026-12-24": 289.2
+  "2026-12-24": 289.2,
+  "2026-12-28": 284.03
  },
- "exchange": "NasdaqGS",
- "fetched_at": "2026-12-28 00:16 UTC",
- "market_time": 1798135201,
- "previous_close": 339.01,
- "price": 289.2,
- "source": "Yahoo Finance",
+ "exchange": "Nasdaq",
+ "fetched_at": "2026-12-28 14:31 UTC",
+ "market_time": 1798468862,
+ "previous_close": 289.2,
+ "price": 284.03,
+ "source": "CNBC",
  "symbol": "GOOG"
 }
