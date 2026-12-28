@@ -1,1 +1,37 @@
-{}
+{
+ "maps|gulf|Gulf of America|gl=ca|on_screen": {
+  "count": 1,
+  "issue": 1341,
+  "new": "Gulf of America, Gulf of Mexico",
+  "old": "Gulf of America",
+  "since": "2026-12-28 04:15 UTC"
+ },
+ "maps|gulf|Gulf of America|gl=gb|on_screen": {
+  "count": 1,
+  "issue": 1343,
+  "new": "Gulf of America",
+  "old": "none",
+  "since": "2026-12-28 04:15 UTC"
+ },
+ "maps|gulf|Gulf of America|gl=mx|on_screen": {
+  "count": 1,
+  "issue": 1342,
+  "new": "Gulf of America, Gulf of Mexico",
+  "old": "Gulf of Mexico",
+  "since": "2026-12-28 04:15 UTC"
+ },
+ "maps|lake|Lake Ontario|gl=ca|on_screen": {
+  "count": 1,
+  "issue": 1345,
+  "new": "Lake Ontario",
+  "old": "none",
+  "since": "2026-12-28 04:15 UTC"
+ },
+ "maps|lake|Lake Ontario|gl=us|on_screen": {
+  "count": 1,
+  "issue": 1344,
+  "new": "Lake America",
+  "old": "none",
+  "since": "2026-12-28 04:15 UTC"
+ }
+}
