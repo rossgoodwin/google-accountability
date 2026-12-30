@@ -1,16 +1,16 @@
 {
- "earth|gulf|Gulf of America|on_screen": {
+ "maps|gulf|Gulf of America|gl=ca|on_screen": {
   "count": 1,
-  "issue": 1470,
-  "new": "Gulf of America, Gulf of Mexico",
+  "issue": 1472,
+  "new": "none",
   "old": "Gulf of America",
-  "since": "2026-12-30 07:39 UTC"
+  "since": "2026-12-30 07:54 UTC"
  },
- "earth|lake|Lake America|on_screen": {
+ "maps|gulf|Gulf of America|gl=gb|on_screen": {
   "count": 1,
-  "issue": 1471,
-  "new": "Lake Ontario",
-  "old": "Lake America",
-  "since": "2026-12-30 07:39 UTC"
+  "issue": 1473,
+  "new": "none",
+  "old": "Gulf of America",
+  "since": "2026-12-30 07:54 UTC"
  }
 }
