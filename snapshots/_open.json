@@ -5,5 +5,12 @@
   "new": "none",
   "old": "Lake America",
   "since": "2027-01-02 05:13 UTC"
+ },
+ "maps|gulf|Gulf of America|gl=ca|on_screen": {
+  "count": 1,
+  "issue": 1661,
+  "new": "none",
+  "old": "Gulf of America",
+  "since": "2027-01-02 05:29 UTC"
  }
 }
